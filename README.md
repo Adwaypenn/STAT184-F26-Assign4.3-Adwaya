@@ -1,4 +1,3 @@
-<img width="1180" height="625" alt="Screenshot 2026-12-04 at 10 22 34 PM" src="https://github.com/user-attachments/assets/64dddc48-20c5-4e0a-a923-9157146b5a7f" />
 # STAT 184 Armed Forces Ranks
 
 ## Introduction
@@ -12,6 +11,8 @@ I used R and the tidyverse.
 
 ## Results
 Most members are enlisted. Men outnumber women in every branch.
+
+<img width="1180" height="625" alt="Screenshot 2026-12-04 at 10 22 34 PM" src="https://github.com/user-attachments/assets/64dddc48-20c5-4e0a-a923-9157146b5a7f" />
 
 ## Contact
 ajs10419@psu.edu
