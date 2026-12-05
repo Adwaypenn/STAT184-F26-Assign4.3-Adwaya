@@ -8,3 +8,6 @@ I used R and the tidyverse.
 - Sorted ranks from lowest to highest.
 - Turned counts into one row per person with `uncount()`.
 - Wrote one function to make a table for each sex.
+
+## Results
+Most members are enlisted. Men outnumber women in every branch.
