@@ -11,3 +11,6 @@ I used R and the tidyverse.
 
 ## Results
 Most members are enlisted. Men outnumber women in every branch.
+
+## Contact
+ajs10419@psu.edu
